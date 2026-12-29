@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
     "julia.environmentPath": "c:\\Windows\\System32\\GeometricControl"
+=======
+    "julia.environmentPath": "c:\\Windows\\System32\\GeodesicControl"
+>>>>>>> origin/main
 }
